@@ -1,10 +1,11 @@
- Dmart Mall Management — Retail Inventory & Sales SQL Project
- Project Overview
+Dmart Mall Management — Retail Inventory & Sales SQL Project
+
+ Project Overview :
 
 The Dmart Mall Management SQL Project is a comprehensive relational database design and analytics system built using SQL (MySQL).
 It simulates real-world retail operations including inventory tracking, sales recording, customer behavior analysis, revenue reporting, and business intelligence queries. This project showcases practical experience with database schema design, data modeling, complex SQL queries, and analytical reporting, making it ideal for SQL Developer, Data Analyst, or Backend roles.
 
- Objective
+ Objective :
 
 The goal of this project is to create a robust Retail Inventory & Sales Database that can:
 
@@ -16,7 +17,7 @@ Support advanced analytical and business intelligence queries
 
 Provide meaningful insights for retail strategy and decision making
 
-Key SQL Concepts Demonstrated
+Key SQL Concepts Demonstrated :
 
 This project uses real-world SQL features including:
 
@@ -32,9 +33,9 @@ Subqueries and window functions (RANK)
 
 Business analytics & reporting queries
 
-✔ Demonstrates both fundamental and advanced SQL techniques.
+Demonstrates both fundamental and advanced SQL techniques.
 
- Database Schema
+ Database Schema :
 
 The database includes the following tables:
 
@@ -54,7 +55,9 @@ sales_items – Line-item sales details
 
 These tables are linked via appropriate foreign key constraints for referential integrity.
 
- Repository Structure
+ 
+ Repository Structure :
+ 
 Dmart_mall_management/
 │
 ├── create_database.sql
@@ -65,7 +68,7 @@ Dmart_mall_management/
 ├── README.md
 └── .gitignore
 
- Real-World Business Use Cases
+ Real-World Business Use Cases :
 
 This project includes 20+ real business problems solved with SQL, such as:
 
@@ -85,7 +88,8 @@ Revenue contribution and trend analysis
 
 These queries represent scenarios encountered in retail analytics and business intelligence roles.
 
-Sample Business Analysis Query
+Sample Business Analysis Query:
+
 SELECT 
     c.category_name,
     SUM(si.quantity * si.price) AS total_revenue
@@ -131,7 +135,7 @@ Dataset Details
 
 This dataset enables realistic analytics and reporting scenarios relevant to retail business systems.
 
-How to Run
+How to Run :
 
 Clone the repository:
 
@@ -161,7 +165,6 @@ Integration with a Node.js backend or REST API
 
 Dashboards with Power BI / Tableau
 
-👤 Author
+ Author :
 
-Anand Venkata Raghava Sai Kundurthi
-GitHub: https://github.com/anandkundurthi
+Anand Kundurthi
